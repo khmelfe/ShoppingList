@@ -1,7 +1,8 @@
 const fs = require("fs"); // file system.
 const xml2js = require("xml2js");//importing xml lib.
 
-fs.readFile('/Users/felixkhmelnitsky/Desktop/Felix/קבצים/Shopping List/Shopping-List/ShoppingList/Server/XML_files/PriceFull7290696200003-068-202509100416-001.xml', "utf-8", (err, data) => {
+//
+fs.readFile('./XML_files/Price7290696200003-068-202509100615-001.xml', "utf-8", (err, data) => {
   if (err) return console.error(err);
 
  

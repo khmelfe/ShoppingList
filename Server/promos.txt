@@ -1,10 +1,10 @@
 {
-  "ItemCode": "9322969000046",
-  "Itemname": "פריכיות תירס עם שומשום 150 גר`",
-  "ManufactorName": "דנשר (1963) בעמ",
+  "ItemCode": "2122",
+  "Itemname": "רימון ישראל",
+  "ManufactorName": "רון דדי וישראל אריזה ושיווק *3",
   "ManufactorCountry": "none",
   "ManufactorItemDescription": "none",
-  "Unitqty": "יח`",
+  "Unitqty": "ק\"ג",
   "QtyInPackage": "1",
-  "ItemPrice": "17.90"
+  "ItemPrice": "9.90"
 }
