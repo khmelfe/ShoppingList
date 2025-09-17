@@ -1,7 +1,10 @@
+
+
+function ReadingXml(){
 const fs = require("fs"); // file system.
 const xml2js = require("xml2js");//importing xml lib.
 
-//
+
 fs.readFile('./XML_files/Price7290696200003-068-202509100615-001.xml', "utf-8", (err, data) => {
   if (err) return console.error(err);
 
@@ -9,7 +12,7 @@ fs.readFile('./XML_files/Price7290696200003-068-202509100615-001.xml', "utf-8", 
 
   xml2js.parseString(data, (err, result) => {
     if (err) return console.error(err);
-
+    
     const sales = result?.Prices?.Products?.[0]?.Product || [];
     for (const Product of sales) {
       const desc = {ItemCode : Product?.ItemCode?.[0] ,
@@ -30,3 +33,9 @@ fs.readFile('./XML_files/Price7290696200003-068-202509100615-001.xml', "utf-8", 
    
   });
 });
+return;
+}
+
+
+//This is a must because it enables to use to share functions,data,values from one file to other files.
+module.exports = {ReadingXml}

@@ -13,6 +13,8 @@ app.use(express.json());
 const uri = process.env.MONGO_URI;
 const { initDb, setUser,checkuser_email,checkusecheckuser_username} = require("./dbcommands");
 
+//fetching the XmlReader
+const {ReadingXml} = require("./Xml_Reader")
 
 //JWT
 const secret =  process.env.jwt_serkey
@@ -55,6 +57,13 @@ app.get("/api",(req,res)=> {
     res.json({"users": ["Userone","Usertwo","Userthree"]})
     
 })
+
+
+//Getting Info from Reading XML Data
+app.get("/TestReadXML",async(req,res)=> {
+  ReadingXml()
+  res.json({"users": ["Userone","Usertwo","Userthree"]})
+});
 
 app.post("/new_user", async (req, res) => {
   try {
